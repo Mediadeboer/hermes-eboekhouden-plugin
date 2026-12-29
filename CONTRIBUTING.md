@@ -26,6 +26,6 @@ Update documentation when behavior changes. Describe external effects and remain
 
 ## Rights and release status
 
-A license has not yet been selected for this candidate. Do not assume that public visibility grants reuse or redistribution rights. Resolve license and contribution terms before accepting external code for an open-source release. Preserve required attribution.
+This project is released under the MIT License (see [LICENSE](LICENSE)). By contributing, you agree that your contributions are licensed under the same terms. Preserve required attribution.
 
 There is no promised response time or release schedule.
