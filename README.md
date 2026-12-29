@@ -2,15 +2,19 @@
 
 # e-Boekhouden.nl plugin for Hermes Agent
 
+[![License: MIT](https://img.shields.io/github/license/Mediadeboer/hermes-eboekhouden-plugin)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3-blue)](https://www.python.org/)
+[![Release](https://img.shields.io/github/v/release/Mediadeboer/hermes-eboekhouden-plugin?include_prereleases)](https://github.com/Mediadeboer/hermes-eboekhouden-plugin/releases)
+
 Use selected e-Boekhouden.nl accounting API operations from Hermes Agent, with a local preview before supported writes.
 
 **For:** Hermes users, Dutch small businesses, and developers who already use e-Boekhouden.nl with REST API access. This plugin is not a replacement for the accounting application.
 
 **Voor Nederlandse gebruikers:** gebruik geselecteerde e-Boekhouden.nl-functies vanuit Hermes. Bekijk eerst een lokale preview van ondersteunde schrijfacties. Je gebruikt je eigen account en API-token.
 
-[Installation](#install) · [Examples](#examples) · [Supported operations](#supported-operations) · [Report an issue](https://github.com/MarketingBoer/hermes-eboekhouden-plugin/issues) · [First preview release](https://github.com/MarketingBoer/hermes-eboekhouden-plugin/releases/tag/v0.1.0)
+[Installation](#install) · [Examples](#examples) · [Supported operations](#supported-operations) · [Report an issue](https://github.com/Mediadeboer/hermes-eboekhouden-plugin/issues) · [First preview release](https://github.com/Mediadeboer/hermes-eboekhouden-plugin/releases/tag/v0.1.0)
 
-If this project is useful to you, [give it a star on GitHub](https://github.com/MarketingBoer/hermes-eboekhouden-plugin). Feedback and focused contributions are welcome.
+If this project is useful to you, [give it a star on GitHub](https://github.com/Mediadeboer/hermes-eboekhouden-plugin). Feedback and focused contributions are welcome.
 
 Connect Hermes Agent to selected e-Boekhouden.nl REST API operations through a native Python plugin. Inspect local dry-run previews before you send supported write requests.
 
@@ -38,7 +42,7 @@ For live requests, you also need an e-Boekhouden.nl account with REST API access
 
 ## Install
 
-The public source is available at [MarketingBoer/hermes-eboekhouden-plugin](https://github.com/MarketingBoer/hermes-eboekhouden-plugin). Review the source and compatibility requirements before installation.
+The public source is available at [Mediadeboer/hermes-eboekhouden-plugin](https://github.com/Mediadeboer/hermes-eboekhouden-plugin). Review the source and compatibility requirements before installation.
 
 ### Local directory
 
@@ -60,7 +64,7 @@ The public GitHub installation, enable command, and Plugin Doctor passed in an i
 This GitHub installation route passed in an isolated Hermes test profile. Live-account interoperability remains unverified:
 
 ```sh
-hermes plugins install MarketingBoer/hermes-eboekhouden-plugin --no-enable
+hermes plugins install Mediadeboer/hermes-eboekhouden-plugin --no-enable
 hermes plugins list
 hermes plugins enable eboekhouden
 ```
